@@ -1,1 +1,1 @@
-# Assembler_project
+This assembler was built during my second year at Amsterdam University College as part of the Advanced Programming course. It served as the final software milestone of Nand2Tetris Part I, following the implementation of the underlying Hack hardware stack (elementary logic gates, ALU, memory, and CPU) in HDL. The HDL hardware solutions are kept private out of respect for the course authors.
